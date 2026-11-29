@@ -6,9 +6,10 @@ Para **microempresas que tienen su propio molino**. El **gerente** pide la soya,
 
 | | |
 |---|---|
-| **Demo (Vercel)** | _pendiente: se agrega al conectar el repositorio en Vercel_ |
-| **Demo (respaldo, GitHub Pages)** | https://dannerser-collab.github.io/agroruta/ |
-| **Presentación** | https://dannerser-collab.github.io/agroruta/presentacion.html |
+| **Demo (Vercel)** | https://agroruta-lilac.vercel.app |
+| **Presentación** | https://agroruta-lilac.vercel.app/presentacion |
+| **Demo de respaldo (GitHub Pages)** | https://dannerser-collab.github.io/agroruta/ |
+| **Presentación de respaldo** | https://dannerser-collab.github.io/agroruta/presentacion.html |
 | **Código** | https://github.com/dannerser-collab/agroruta |
 
 ## Observaciones: cómo probar la demo
