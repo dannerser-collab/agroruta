@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgroRuta · Presentación</title>
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <style>
+    :root { --verde: #0f7b4a; --verde-osc: #0a5c37; --verde-claro: #e6f4ec; --naranja: #e8890c; --rojo: #c62828; --texto: #1a1d1f; --suave: #5f686d; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--texto); background: #10161a; }
+    .diapo {
+      position: absolute; inset: 0; display: none; flex-direction: column; justify-content: center;
+      padding: 6vh 8vw; background: #fff; overflow: hidden;
+    }
+    .diapo.activa { display: flex; }
+    .diapo.oscura { background: linear-gradient(135deg, #14935a, #0a5c37); color: #fff; }
+    .etiqueta { font-size: clamp(12px, 1.4vw, 18px); font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--verde); margin-bottom: 1.5vh; }
+    .oscura .etiqueta { color: #ffd27a; }
+    h1 { font-size: clamp(36px, 6.5vw, 96px); margin: 0 0 2vh; line-height: 1.02; }
+    h2 { font-size: clamp(28px, 4.2vw, 64px); margin: 0 0 3vh; line-height: 1.08; }
+    p, li { font-size: clamp(16px, 2vw, 30px); line-height: 1.4; }
+    ul { padding-left: 1.2em; margin: 0; }
+    li { margin: .5em 0; }
+    .sub { font-size: clamp(18px, 2.4vw, 36px); opacity: .9; max-width: 28ch; }
+    .grilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2.5vw; }
+    .cifra { background: var(--verde-claro); border-radius: 20px; padding: 3vh 2vw; }
+    .cifra b { display: block; font-size: clamp(30px, 4.6vw, 72px); color: var(--verde-osc); line-height: 1; }
+    .cifra span { font-size: clamp(14px, 1.6vw, 24px); color: var(--suave); }
+    .cifra.roja { background: #fdecea; } .cifra.roja b { color: var(--rojo); }
+    .cifra.naranja { background: #fff3e0; } .cifra.naranja b { color: #a85d00; }
+    .frase { font-size: clamp(22px, 3.2vw, 48px); line-height: 1.3; border-left: 8px solid var(--verde); padding-left: 3vw; }
+    .frase b { color: var(--verde); }
+    .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 4vw; }
+    .caja { border: 3px solid #e6e9eb; border-radius: 24px; padding: 3vh 2.5vw; }
+    .caja h3 { font-size: clamp(20px, 2.6vw, 40px); margin: 0 0 1.5vh; }
+    .caja.g { border-color: var(--verde); } .caja.c { border-color: var(--naranja); }
+    .formula { font-family: ui-monospace, Consolas, monospace; background: #f3f5f6; border-radius: 14px; padding: 2vh 2vw; font-size: clamp(14px, 1.8vw, 26px); margin: 1.5vh 0; }
+    .logo { width: clamp(70px, 9vw, 130px); border-radius: 26%; margin-bottom: 3vh; box-shadow: 0 10px 40px rgba(0,0,0,.25); }
+    .pie { position: fixed; left: 0; right: 0; bottom: 0; height: 5px; background: rgba(255,255,255,.15); z-index: 5; }
+    .barra { height: 100%; background: var(--naranja); transition: width .3s; }
+    .num { position: fixed; right: 18px; bottom: 14px; font-size: 13px; color: #8a959b; z-index: 5; }
+    .nav { position: fixed; bottom: 12px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 5; }
+    .nav button { border: 0; background: rgba(0,0,0,.08); color: inherit; width: 42px; height: 42px; border-radius: 50%; font-size: 18px; cursor: pointer; }
+    a { color: var(--verde); font-weight: 700; }
+    .oscura a { color: #ffd27a; }
+    .fuente { font-size: clamp(11px, 1.1vw, 15px); color: var(--suave); margin-top: 3vh; }
+    .oscura .fuente { color: rgba(255,255,255,.75); }
+    kbd { background: #f3f5f6; border: 1px solid #d9dee1; border-bottom-width: 3px; border-radius: 8px; padding: 2px 10px; font-family: inherit; font-weight: 700; }
+    @media (max-width: 700px) { .dos { grid-template-columns: 1fr; } }
+    @media print {
+      @page { size: 1280px 720px; margin: 0; }
+      body { background: #fff; }
+      .diapo { display: flex !important; position: relative; width: 1280px; height: 720px; page-break-after: always; }
+      .pie, .num, .nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<section class="diapo oscura activa">
+  <img class="logo" src="icons/icon.svg" alt="">
+  <div class="etiqueta">Hackathon Regional 2026 · Santa Cruz · Reto 1</div>
+  <h1>AgroRuta</h1>
+  <p class="sub">Trae tu soya a tiempo y sin gastar de más. Para microempresas con su propio molino.</p>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Lo que nos contaron</div>
+  <h2>Una gerente con molino en Jorochito trae soya desde Empresa Grano (57 km)</h2>
+  <div class="grilla">
+    <div class="cifra"><b>1.730 Bs</b><span>por viaje con su camión de 13 t: diésel 1.500 + chofer 200 + peaje 30</span></div>
+    <div class="cifra naranja"><b>×2</b><span>le paga al chofer cuando el viaje se complica y tiene que buscar otra ruta</span></div>
+    <div class="cifra"><b>10 Bs</b><span>por bolsa de 50 kg si alquila otro camión (hasta 30 t)</span></div>
+  </div>
+  <p>Los cambios se avisan por WhatsApp… <b>si hay señal</b>. En tiempos difíciles, los molinos vecinos se prestan soya.</p>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Por qué duele hoy</div>
+  <h2>Cada viaje mal planificado cuesta más que nunca</h2>
+  <div class="grilla">
+    <div class="cifra roja"><b>+110%</b><span>el diésel: de Bs 9,80 a Bs 20,57 por litro en 66 días</span></div>
+    <div class="cifra roja"><b>30</b><span>bloqueos registrados por la ABC en El Torno – La Guardia desde 2021</span></div>
+    <div class="cifra roja"><b>35 días</b><span>duró el bloqueo más largo en ese tramo</span></div>
+  </div>
+  <p class="fuente">Fuentes: Correo del Sur y El Diario (precio del diésel, 2026); ABC vía github.com/mauforonda/transitabilidad-bolivia (bloqueos agrupados por tramo, 2021–2026).</p>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Nuestro enfoque</div>
+  <p class="frase">Ayudamos a <b>la gerente de una microempresa con molino</b> a <b>decidir cómo traer su soya (su camión, uno alquilado o un préstamo de un vecino) y por qué ruta</b>, en <b>Empresa Grano → Jorochito</b>, y lo comprobamos con <b>sus costos reales y el estado de los caminos de la ABC</b>.</p>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">La solución</div>
+  <h2>Dos perfiles, una app sencilla</h2>
+  <div class="dos">
+    <div class="caja g">
+      <h3>🏭 Gerente</h3>
+      <ul>
+        <li>Elige el silo y cuántas toneladas</li>
+        <li>La app le dice si <b>le conviene su camión o alquilar</b> y cuánto ahorra</li>
+        <li>Asigna <b>ruta inicial y plan B</b> (sugeridas según la ABC)</li>
+        <li>Recibe un aviso si el chofer cambia de ruta, con el nuevo costo</li>
+      </ul>
+    </div>
+    <div class="caja c">
+      <h3>🚚 Chofer</h3>
+      <ul>
+        <li>Ve en el mapa la ruta que le asignaron</li>
+        <li>Recibe alertas de bloqueos y derrumbes antes de salir</li>
+        <li>Un botón para <b>cambiar al plan B</b> y avisar el motivo</li>
+        <li>Navega con Google Maps, incluso sin internet</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Cómo decide</div>
+  <h2>Números claros, sin que nadie elija el estado del camino</h2>
+  <div class="formula">Mi camión = km × 2 × 0,64 L/km × Bs 20,57 + chofer + peaje</div>
+  <div class="formula">Alquiler = bolsas de 50 kg × precio por bolsa</div>
+  <ul>
+    <li>El estado de cada ruta sale <b>solo</b> de los datos de la ABC (se actualizan cada 2 h)</li>
+    <li>Ruta cerrada → sugiere la más barata que esté libre</li>
+    <li>Todo cerrado → recomienda <b>pedir soya a un molino vecino</b> y lleva la cuenta del préstamo</li>
+  </ul>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Lo que descubrimos</div>
+  <h2>Entre La Guardia, El Torno y Jorochito hay una sola carretera</h2>
+  <ul>
+    <li>Según OpenStreetMap, todas las rutas al molino pasan por ese tramo: el plan B sirve para esquivar problemas en la ciudad y en los accesos</li>
+    <li>Cuando el bloqueo es en ese tramo, <b>ningún camión pasa</b>: la mejor salida es la red de molinos vecinos</li>
+    <li>Con el diésel a Bs 20,57, la app muestra cuándo conviene alquilar en vez de usar el camión propio</li>
+  </ul>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Tecnología</div>
+  <h2>Funciona en el celular, con o sin señal</h2>
+  <div class="grilla">
+    <div class="cifra"><b>PWA</b><span>se instala en el celular y funciona sin internet</span></div>
+    <div class="cifra"><b>ABC</b><span>estado de caminos: solo baja ~400 KB de lo más nuevo</span></div>
+    <div class="cifra"><b>OSM</b><span>rutas reales por carretera (OSRM) y mapa Leaflet</span></div>
+    <div class="cifra"><b>WhatsApp</b><span>la ruta y los avisos también salen por WhatsApp o SMS</span></div>
+  </div>
+</section>
+
+<section class="diapo">
+  <div class="etiqueta">Pruébalo</div>
+  <h2>Demo en vivo</h2>
+  <ul>
+    <li>Entra con <b>cualquier nombre</b> y un <b>PIN de 4 números</b> (queda guardado en ese navegador)</li>
+    <li>Abre <b>dos pestañas</b>: una como gerente y otra como chofer</li>
+    <li><kbd>Ctrl</kbd>+<kbd>0</kbd> simula un bloqueo → aparece el plan B</li>
+    <li><kbd>Ctrl</kbd>+<kbd>1</kbd> simula un derrumbe por lluvias → todo cerrado, préstamo de un vecino (si Chrome cambia de pestaña: <kbd>Alt</kbd>+<kbd>1</kbd>)</li>
+  </ul>
+  <p><a href="./">Abrir la app →</a></p>
+</section>
+
+<section class="diapo oscura">
+  <div class="etiqueta">Próximos pasos</div>
+  <h2>De prototipo a herramienta diaria</h2>
+  <ul>
+    <li>Servidor (Firebase) para que gerente y chofer usen celulares distintos</li>
+    <li>Ubicación real de los silos y cotizaciones reales de transportistas</li>
+    <li>Probarlo con más molinos de la zona de El Torno</li>
+    <li>Avisos de lluvia para adelantar pedidos antes de que se corte el camino</li>
+  </ul>
+  <p class="fuente">AgroRuta · Hackathon Regional 2026 · Santa Cruz</p>
+</section>
+
+<div class="pie"><div class="barra" id="barra"></div></div>
+<div class="nav"><button id="ant" aria-label="Anterior">←</button><button id="sig" aria-label="Siguiente">→</button></div>
+<div class="num" id="num"></div>
+
+<script>
+  const diapos = [...document.querySelectorAll('.diapo')];
+  let i = Math.min(Math.max(0, Number(location.hash.slice(1)) - 1 || 0), diapos.length - 1);
+  function ir(n) {
+    i = Math.min(Math.max(0, n), diapos.length - 1);
+    diapos.forEach((d, k) => d.classList.toggle('activa', k === i));
+    document.getElementById('barra').style.width = `${((i + 1) / diapos.length) * 100}%`;
+    document.getElementById('num').textContent = `${i + 1} / ${diapos.length}`;
+    history.replaceState(null, '', `#${i + 1}`);
+  }
+  document.addEventListener('keydown', (e) => {
+    if (['ArrowRight', 'PageDown', ' ', 'Enter'].includes(e.key)) { e.preventDefault(); ir(i + 1); }
+    if (['ArrowLeft', 'PageUp', 'Backspace'].includes(e.key)) { e.preventDefault(); ir(i - 1); }
+    if (e.key === 'Home') ir(0);
+    if (e.key === 'End') ir(diapos.length - 1);
+  });
+  document.getElementById('sig').onclick = () => ir(i + 1);
+  document.getElementById('ant').onclick = () => ir(i - 1);
+  let x0 = null;
+  document.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; });
+  document.addEventListener('touchend', (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    if (Math.abs(dx) > 50) ir(i + (dx < 0 ? 1 : -1));
+    x0 = null;
+  });
+  ir(i);
+</script>
+</body>
+</html>

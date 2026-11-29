@@ -1,0 +1,26 @@
+{
+  "app": "AgroRuta",
+  "diesel": {
+    "precio_bs_litro": 20.57,
+    "vigente_desde": "24/11/2026",
+    "fuente": "ANH (precio nacional, rige en Santa Cruz)"
+  },
+  "consumo_l_km": 0.64,
+  "nota_consumo": "0,64 L/km sale de la entrevista: 1.500 Bs de diésel para 114 km ida y vuelta a Bs 20,57 el litro.",
+  "kg_por_bolsa": 50,
+  "multiplicador_chofer_plan_b": 2,
+  "empresa_por_defecto": {
+    "nombre": "Mi microempresa",
+    "camion_placa": "4521KDH",
+    "camion_capacidad_t": 13,
+    "chofer_nombre": "Carlos",
+    "chofer_telefono": "",
+    "chofer_pago_bs": 200,
+    "peaje_bs": 30
+  },
+  "abc": {
+    "csv_url": "https://raw.githubusercontent.com/mauforonda/transitabilidad-bolivia/HEAD/data.csv",
+    "bytes_finales": 400000,
+    "radio_km": 2
+  }
+}

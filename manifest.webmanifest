@@ -1,0 +1,14 @@
+{
+  "name": "AgroRuta",
+  "short_name": "AgroRuta",
+  "description": "Para microempresas con molino: pide tu soya, elige ruta y plan B, y sigue a tu chofer.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f7b4a",
+  "theme_color": "#0f7b4a",
+  "lang": "es",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

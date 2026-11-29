@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="f" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14935a"/>
+      <stop offset="1" stop-color="#0a5c37"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#f)"/>
+  <!-- camino -->
+  <path d="M96 430 C 150 330, 330 360, 300 250 S 330 150, 360 140" fill="none" stroke="#ffffff" stroke-width="54" stroke-linecap="round"/>
+  <path d="M96 430 C 150 330, 330 360, 300 250 S 330 150, 360 140" fill="none" stroke="#0f7b4a" stroke-width="8" stroke-linecap="round" stroke-dasharray="22 22"/>
+  <!-- pin de destino -->
+  <path d="M360 52 c-48 0 -84 36 -84 82 c0 58 84 136 84 136 s84 -78 84 -136 c0 -46 -36 -82 -84 -82z" fill="#ffb21e"/>
+  <circle cx="360" cy="134" r="30" fill="#ffffff"/>
+</svg>

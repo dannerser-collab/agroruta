@@ -1,0 +1,8 @@
+{
+  "nota": "Tramos de la ABC por los que pasan las rutas. lat/lon = inicio del tramo según la ABC (se usa para los eventos publicados sin coordenada). en_todas_las_rutas = true si TODAS las rutas al molino pasan por ese tramo (según OpenStreetMap no hay otra carretera entre La Guardia, El Torno y Jorochito).",
+  "tramos": [
+    { "clave": "el torno (puente) - la guardia", "nombre": "El Torno – La Guardia", "lat": -17.93639, "lon": -63.35004, "en_todas_las_rutas": true },
+    { "clave": "angostura (reten) - el torno", "nombre": "El Torno – Angostura", "lat": -18.10832, "lon": -63.4575, "en_todas_las_rutas": true },
+    { "clave": "la guardia (c. naci", "nombre": "La Guardia – cruce Ruta 9", "lat": -17.88567, "lon": -63.29441, "en_todas_las_rutas": false }
+  ]
+}

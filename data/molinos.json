@@ -1,0 +1,8 @@
+{
+  "nota": "Molinos vecinos de EJEMPLO (nombres y datos ficticios). El teléfono vacío hace que WhatsApp pida elegir el contacto.",
+  "molinos": [
+    { "id": "m1", "nombre": "Molino Vecino A (ejemplo)", "zona": "Jorochito", "telefono": "", "lat": -18.045, "lon": -63.418, "stock_t_aprox": 20 },
+    { "id": "m2", "nombre": "Molino Vecino B (ejemplo)", "zona": "El Torno", "telefono": "", "lat": -17.992, "lon": -63.388, "stock_t_aprox": 35 },
+    { "id": "m3", "nombre": "Molino Vecino C (ejemplo)", "zona": "La Angostura", "telefono": "", "lat": -18.100, "lon": -63.452, "stock_t_aprox": 10 }
+  ]
+}

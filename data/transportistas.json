@@ -1,0 +1,8 @@
+{
+  "nota": "Empresas de alquiler de transporte de EJEMPLO (nombres y precios ficticios, tomando como base 10 Bs por bolsa de 50 kg).",
+  "empresas": [
+    { "id": "t1", "nombre": "Transportes del Norte", "bs_por_bolsa": 10, "capacidad_t": 30, "llega_en_h": 2, "estrellas": 4.7, "telefono": "" },
+    { "id": "t2", "nombre": "Fletes Rápidos", "bs_por_bolsa": 11, "capacidad_t": 30, "llega_en_h": 1, "estrellas": 4.9, "telefono": "" },
+    { "id": "t3", "nombre": "Carga Económica", "bs_por_bolsa": 9.5, "capacidad_t": 25, "llega_en_h": 5, "estrellas": 4.3, "telefono": "" }
+  ]
+}

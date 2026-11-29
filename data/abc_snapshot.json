@@ -1,0 +1,30 @@
+{
+  "generado": "2026-11-29 15:18:38",
+  "ultima_consulta_abc": "2026-11-29 12:47:14",
+  "csv_bytes": 16506273,
+  "fuente": "ABC vía github.com/mauforonda/transitabilidad-bolivia",
+  "eventos_activos": [
+    {
+      "fecha_reporte": "2026-11-29 06:21:08",
+      "lat": -18.10832,
+      "lon": -63.4575,
+      "codigo": "b",
+      "estado": "b - transitable con precaución",
+      "seccion": "angostura (reten) - el torno (puente)",
+      "evento": "ningun evento",
+      "alternativa": "circulación normal",
+      "tramo": "El Torno – Angostura"
+    },
+    {
+      "fecha_reporte": "2026-11-29 06:21:08",
+      "lat": -18.15336,
+      "lon": -63.61449,
+      "codigo": "b",
+      "estado": "b - transitable con precaución",
+      "seccion": "bermejo (pta. prin. cmpto. s.n.c.) - angostura (reten)",
+      "evento": "saturacion de plataforma",
+      "alternativa": "circulación normal",
+      "tramo": null
+    }
+  ]
+}

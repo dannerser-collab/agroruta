@@ -1,0 +1,18 @@
+{
+  "nota": "Silos de origen. Solo 'Empresa Grano' viene de la entrevista (ubicación aproximada). Los demás son EJEMPLOS ficticios. Después de editar, correr: python scripts/generar_rutas.py",
+  "destino": { "nombre": "Mi molino", "zona": "Jorochito", "lat": -18.0562, "lon": -63.4275 },
+  "silos": [
+    { "id": "grano", "nombre": "Empresa Grano", "zona": "Parque Industrial (aprox.)", "lat": -17.745, "lon": -63.155, "ejemplo": false },
+    { "id": "warnes", "nombre": "Silo Norte", "zona": "Warnes", "lat": -17.5101, "lon": -63.1647, "ejemplo": true },
+    { "id": "cotoca", "nombre": "Silo Este", "zona": "Cotoca", "lat": -17.7545, "lon": -62.9962, "ejemplo": true },
+    { "id": "montero", "nombre": "Silo Montero", "zona": "Montero", "lat": -17.342, "lon": -63.2558, "ejemplo": true }
+  ],
+  "desvios": [
+    { "nombre": "Santos Dumont", "lat": -17.835, "lon": -63.175 },
+    { "nombre": "el oeste de la ciudad", "lat": -17.79, "lon": -63.22 },
+    { "nombre": "el norte de la ciudad", "lat": -17.73, "lon": -63.17 },
+    { "nombre": "el este de la ciudad", "lat": -17.77, "lon": -63.10 },
+    { "nombre": "Montero", "lat": -17.342, "lon": -63.2558 },
+    { "nombre": "Okinawa", "lat": -17.23, "lon": -62.89 }
+  ]
+}
